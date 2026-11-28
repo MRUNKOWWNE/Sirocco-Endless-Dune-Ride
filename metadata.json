@@ -1,0 +1,6 @@
+{
+  "name": "Sirocco — Endless Dune Ride",
+  "description": "A tranquil, minimalist endless desert sandboarding game with front-view perspective-shifting paths, dynamic weather, and a procedural lo-fi soundtrack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
